@@ -8,6 +8,7 @@ import Events from "@/components/Events";
 import Faculty from "@/components/Faculty";
 import Testimonials from "@/components/Testimonials";
 import Footer from "@/components/Footer";
+import ChatBot from "@/components/ChatBot";
 
 export default function Home() {
   return (
@@ -22,6 +23,7 @@ export default function Home() {
       <Faculty />
       <Testimonials />
       <Footer />
+      <ChatBot />
     </main>
   );
 }
