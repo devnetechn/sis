@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: #333;
+  background: #ffffff;
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet-active {
+  background-color: #D4A843 !important;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #D4A843 !important;
+}
